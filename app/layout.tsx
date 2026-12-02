@@ -2,9 +2,16 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
+const title = 'JuryRig — Test the judge'
+const description = 'Would your AI grader choose the same answer if you swapped the order? Explore five LLM judge audits, build a test case, and run it with the open-source Python toolkit.'
+
 export const metadata: Metadata = {
-  title: 'juryrig — Test the judge',
-  description: 'A zero-dependency Python toolkit for testing the AI models you use as graders before you trust their scores.',
+  metadataBase: new URL('https://exposur-ochre.vercel.app'),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: { type: 'website', siteName: 'JuryRig', url: '/', title, description },
+  twitter: { card: 'summary_large_image', title, description },
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
