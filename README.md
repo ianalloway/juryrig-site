@@ -1,5 +1,7 @@
 # juryrig site
 
+[![CI](https://github.com/ianalloway/juryrig-site/actions/workflows/ci.yml/badge.svg)](https://github.com/ianalloway/juryrig-site/actions/workflows/ci.yml)
+
 The public landing page for [juryrig](https://github.com/ianalloway/juryrig),
 Ian Alloway's Python toolkit for auditing LLM judges.
 
